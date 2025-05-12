@@ -1,0 +1,14 @@
+{
+  "name": "calimune-primitives",
+  "version": "0.1.0",
+  "scripts": {},
+  "dependencies": {
+    "@multiformats/multiaddr": "^12.4.0",
+    "@types/bs58": "^4.0.4",
+    "@types/crypto-js": "^4.2.2",
+    "bs58": "^6.0.0",
+    "crypto": "^1.0.1",
+    "multiformats": "^13.3.3",
+    "url": "^0.11.4"
+  }
+}
